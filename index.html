@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form | Week 2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="form-card">
+    <h1>Register Now</h1>
+    <p>Join our community by filling out the form below.</p>
+    <form>
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required />
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Create a password" required />
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="98765 43210" />
+      </div>
+
+      <div class="field">
+        <label for="course">Select Course</label>
+        <select id="course" name="course">
+          <option value="web-design">Web Design</option>
+          <option value="app-development">App Development</option>
+          <option value="ui-ux">UI/UX</option>
+          <option value="digital-marketing">Digital Marketing</option>
+        </select>
+      </div>
+
+      <label class="checkbox-label" for="terms">
+        <input id="terms" name="terms" type="checkbox" required />
+        I agree to the terms and privacy policy
+      </label>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </div>
+</body>
+</html>
